@@ -1,0 +1,40 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "date": "2026-04-01",
+      "title": "お給料",
+      "amount": 250000,
+      "type": "income"
+    },
+    {
+      "id": "2",
+      "date": "2026-04-05",
+      "title": "スーパー（食材）",
+      "amount": 3500,
+      "type": "expense"
+    },
+    {
+      "id": "3",
+      "date": "2026-04-10",
+      "title": "家賃",
+      "amount": 80000,
+      "type": "expense"
+    },
+    {
+      "id": "4",
+      "date": "2026-04-11",
+      "title": "カフェ",
+      "amount": 500,
+      "type": "expense"
+    },
+    {
+      "id": "Vh6ci3tY-IY",
+      "date": "2026-04-12",
+      "title": "ヨガ",
+      "amount": 3000,
+      "type": "expense"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
